@@ -1,0 +1,51 @@
+1-  USING ---> SemanticChunker best 
+
+##? INPUT
+ العميل بيشتكي إن لمبة الراوتر بتنور وتطفي بقالها ٣ أيام
+
+##? OUTPUT
+    Match Score (Lower distance is better): 11.3779
+    - **Fiber Optic Cuts:** Escalate immediately to Tier 3 Fiber Ops. SLA is 12 hours. - **Mass Outage (Area Level):** Do not dispatch individual technicians. Read the 'Global Outage Script' to the customer.
+    --------------------------------------------------
+    Match Score: 12.9484
+    # Telecom Egypt Internal Technical Support Knowledge Base (Confidential)
+
+    ## 1. General Service Level Agreement (SLA) & Dispatch Policies
+    If a customer reports an internet outage (DSL blinking or no sync):
+    - The L1 agent must first ensure the customer has restarted the router and checked internal wiring. - If the issue persists for more than 24 hours, the L1 agent must escalate to the Central Exchange team. - A Field Technician must be dispatched if the line noise margin is below 6dB or if the DSL light is completely off/blinking for 3 consecutive days. - The customer must be informed that the technician will contact them within 48 working hours. - Compensation of 5GB mobile data is authorized ONLY if the outage exceeds 72 hours. ## 2. Hardware Specifications & Router Guides
+
+    ### Router Model: VDF-ZTE-2023X1
+    - **Manufacturer:** ZTE
+    - **Max Supported Speed:** 200 Mbps
+    - **DSL Light Behavior:** If blinking, indicates failure to sync with the central exchange. If solid green, sync is successful.
+    --------------------------------------------------
+    Match Score: 12.9730
+    ...
+    - **Manufacturer:** Nokia
+    - **Max Supported Speed:** 200 Mbps
+    - **DSL Light Behavior:** If blinking, indicates failure to sync with the central exchange. If solid green, sync is successful.
+    --------------------------------------------------
+
+
+    2 - USING -> MarkdownHeaderTextSplitter
+        --------------------------------------------------
+    Match Score (Lower distance is better): 12.1922
+    - **Billing Issues:** Transfer to 111.
+    - **Fiber Optic Cuts:** Escalate immediately to Tier 3 Fiber Ops. SLA is 12 hours.
+    - **Mass Outage (Area Level):** Do not dispatch individual technicians. Read the 'Global Outage Script' to the customer.
+    --------------------------------------------------
+    Match Score: 12.8553
+    If a customer reports an internet outage (DSL blinking or no sync):
+    - The L1 agent must first ensure the customer has restarted the router and checked internal wiring.
+    - If the issue persists for more than 24 hours, the L1 agent must escalate to the Central Exchange team.
+    - A Field Technician must be dispatched if the line noise margin is below 6dB or if the DSL light is completely off/blinking for 3 consecutive days.
+    - The customer must be informed that the technician will contact them within 48 working hours.
+    - Compensation of 5GB mobile data is authorized ONLY if the outage exceeds 72 hours.
+    --------------------------------------------------
+    Match Score: 14.5581
+    - **Manufacturer:** TP-Link
+    - **Max Supported Speed:** 30 Mbps
+    ...
+    - **Internet Light Behavior:** If red, authentication failure (wrong PPPoE username/password). If off, no IP assigned.
+    - **Troubleshooting Step 1:** Restart router and wait 2 minutes.
+    - **Troubleshooting Step 2:** Factory reset by holding the reset pin for 10 seconds. Reconfigure with VLAN ID 35.
